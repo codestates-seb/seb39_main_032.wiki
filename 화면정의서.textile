@@ -20,6 +20,7 @@ RU-013 * api/main/asd *GET
 
 (요구사항 ID/ API주소/ method)
 RL-001 * api/main/asd *GET
+
 RL-002 * api/main/asd *GET 
 RL-003 * api/main/asd *GET 
 RL-004 * api/main/asd *GET 
@@ -35,6 +36,7 @@ RL-006 * api/main/asd *GET
 
 (요구사항 ID/ API주소/ method)
 RJ-001 * api/main/asd *GET
+
 RJ-002 * api/main/asd *GET 
 RJ-003 * api/main/asd *GET 
 RJ-004 * api/main/asd *GET 
